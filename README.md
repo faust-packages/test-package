@@ -1,2 +1,2 @@
-# test-package
-test package for faust
+# test_package
+test_package for faust 
